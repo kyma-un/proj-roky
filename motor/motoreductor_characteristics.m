@@ -1,0 +1,8 @@
+%% Carácteristicas de motor eléctrico
+
+
+
+
+
+
+
