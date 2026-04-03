@@ -1,0 +1,203 @@
+(footprint "UCB-C Module Sparkfun"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -10.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3b7fd72a-0c33-4117-a73b-ee3f0c5896d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "UCB-C Module Sparkfun"
+		(at 0 -9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d54f04a7-c590-4550-a866-6bbacbe16d66")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c9efc22-d9d8-40b4-86ae-d18fc538356e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f44c1da-8ba7-477a-8044-e2e5326beae1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -11 -6)
+		(end -11 6.6)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "de0405c1-e988-4d29-8955-c3b3b3b1907e")
+	)
+	(fp_line
+		(start -11 6.6)
+		(end 10.45 6.6)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c189b6a7-de97-45ef-8ce1-3265e50f5bf4")
+	)
+	(fp_line
+		(start 10.45 -6)
+		(end -11 -6)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a393a208-2592-4140-9f4c-c54b331918c6")
+	)
+	(fp_line
+		(start 10.45 6.6)
+		(end 10.45 -6)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f8d6fd73-32c2-4590-ba72-f8564cbb66ed")
+	)
+	(fp_circle
+		(center -8.275 -3.4)
+		(end -6.775 -3.4)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8e4f7ef9-864a-404a-bda9-fb9e1f2be86c")
+	)
+	(fp_circle
+		(center 7.725 -3.4)
+		(end 9.225 -3.4)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "0aa3be49-b0e3-4d69-94b6-638c107f89d9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -7.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "58349666-c205-4dc6-b5d7-8619180ee283")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 6.070692 5.33)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d4aa96de-3c1f-4602-9755-6ed10f7280fd")
+	)
+	(pad "2" thru_hole circle
+		(at 3.530692 5.33)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "b2b3cc77-8470-40f9-bf6a-ef77628c1ac1")
+	)
+	(pad "3" thru_hole circle
+		(at 0.990692 5.33)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "ed03a395-5b91-4b4d-b448-29f33146805c")
+	)
+	(pad "4" thru_hole circle
+		(at -1.549308 5.33)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "45e00a6a-8cf5-41c5-b55c-0c6d2a6b9607")
+	)
+	(pad "5" thru_hole circle
+		(at -4.089308 5.33)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "50243569-c94d-4f79-aca7-4567ae4b7165")
+	)
+	(pad "6" thru_hole circle
+		(at -6.629308 5.33)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "a99f8b6e-9039-47c1-a485-0e9959eacc1e")
+	)
+	(group ""
+		(uuid "6d8c8151-5588-4095-875b-fb3ba5948e42")
+		(members "0aa3be49-b0e3-4d69-94b6-638c107f89d9" "8e4f7ef9-864a-404a-bda9-fb9e1f2be86c"
+			"a393a208-2592-4140-9f4c-c54b331918c6" "c189b6a7-de97-45ef-8ce1-3265e50f5bf4"
+			"de0405c1-e988-4d29-8955-c3b3b3b1907e" "f8d6fd73-32c2-4590-ba72-f8564cbb66ed"
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/assets/USB-C power/Sparkfun USB-C Female Breakout 6P.step"
+		(offset
+			(xyz 10.5 6 2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -180)
+		)
+	)
+)
