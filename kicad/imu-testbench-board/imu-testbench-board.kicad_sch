@@ -1971,8 +1971,8 @@
 		(start 220.98 33.02)
 		(end 262.89 83.82)
 		(stroke
-			(width 0)
-			(type default)
+			(width 0.0508)
+			(type solid)
 		)
 		(fill
 			(type none)
@@ -1983,8 +1983,8 @@
 		(start 49.53 111.76)
 		(end 118.11 162.56)
 		(stroke
-			(width 0)
-			(type default)
+			(width 0.0508)
+			(type solid)
 		)
 		(fill
 			(type none)
@@ -1995,8 +1995,8 @@
 		(start 220.98 86.36)
 		(end 262.89 109.22)
 		(stroke
-			(width 0)
-			(type default)
+			(width 0.0508)
+			(type solid)
 		)
 		(fill
 			(type none)
@@ -2007,8 +2007,8 @@
 		(start 49.53 33.02)
 		(end 118.11 109.22)
 		(stroke
-			(width 0)
-			(type default)
+			(width 0.0508)
+			(type solid)
 		)
 		(fill
 			(type none)
@@ -2019,8 +2019,8 @@
 		(start 120.65 111.76)
 		(end 170.18 162.56)
 		(stroke
-			(width 0)
-			(type default)
+			(width 0.0508)
+			(type solid)
 		)
 		(fill
 			(type none)
@@ -2031,7 +2031,7 @@
 		(start 120.65 33.02)
 		(end 218.44 109.22)
 		(stroke
-			(width 0.0254)
+			(width 0.0508)
 			(type solid)
 		)
 		(fill
@@ -2176,15 +2176,16 @@
 		)
 		(uuid "b7c811d8-f295-42cb-9b13-604fb545a895")
 	)
-	(text "Indicador de alimentacion"
+	(text "Mounting Holes\n"
 		(exclude_from_sim no)
-		(at 240.792 89.662 0)
+		(at 223.012 89.408 0)
 		(effects
 			(font
 				(size 1.778 1.778)
 				(thickness 0.3556)
 				(bold yes)
 			)
+			(justify left)
 		)
 		(uuid "c0978681-f629-4d28-aafb-ba654ceb8efe")
 	)
