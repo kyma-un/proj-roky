@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Kyma_Power")(type "KiCad")(uri "${KIPRJMOD}/assets/BMI160/Kyma_Power.kicad_sym")(options "")(descr ""))
+)

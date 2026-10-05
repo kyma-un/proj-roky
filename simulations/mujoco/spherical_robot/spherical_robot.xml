@@ -1,0 +1,92 @@
+<mujoco model="roky">
+  <compiler angle="radian" autolimits="true"/>
+
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic"
+          iterations="40" ls_iterations="15" noslip_iterations="2">
+    <flag warmstart="enable"/>
+  </option>
+
+  <visual>
+    <headlight ambient="0.35 0.35 0.35" diffuse="0.7 0.7 0.7" specular="0.2 0.2 0.2"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="140" elevation="-25"/>
+  </visual>
+
+  <statistic center="0 0 0.2" extent="1.5"/>
+
+  <default>
+    <geom contype="0" conaffinity="0" rgba="0.6 0.6 0.65 1"/>
+    <joint damping="0.02" armature="0.004"/>
+    <default class="collision">
+      <geom contype="1" conaffinity="1" condim="6" friction="1.2 0.01 0.002"
+            solref="0.01 1" solimp="0.92 0.98 0.001" margin="0"/>
+    </default>
+  </default>
+
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" mark="edge" width="512" height="512"
+             rgb1="0.25 0.32 0.38" rgb2="0.12 0.16 0.2" markrgb="0.8 0.8 0.8"/>
+    <material name="grid" texture="grid" texrepeat="6 6" texuniform="true" reflectance="0.05"/>
+    <material name="shell" rgba="0.2 0.55 0.85 0.35" specular="0.4" shininess="0.4"/>
+    <material name="bob" rgba="0.92 0.38 0.16 1" specular="0.3"/>
+    <material name="gold" rgba="0.95 0.78 0.15 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 4" dir="0 0 -1" directional="true"/>
+    <geom name="floor" class="collision" type="plane" size="40 40 0.1" material="grid"/>
+
+    <!-- Ejes de referencia: rojo +X, verde +Y. -->
+    <geom name="axis_x" type="capsule" fromto="0 0 0.012 0.6 0 0.012" size="0.012"
+          rgba="0.85 0.2 0.2 1"/>
+    <geom name="axis_y" type="capsule" fromto="0 0 0.012 0 0.6 0.012" size="0.012"
+          rgba="0.2 0.75 0.3 1"/>
+
+    <body name="shell" pos="0 0 0.15">
+      <freejoint name="root"/>
+      <inertial pos="0 0 0" mass="0.7" diaginertia="0.0105 0.0105 0.0105"/>
+      <geom name="shell" class="collision" type="sphere" size="0.15" mass="0" material="shell"/>
+      <site name="imu" pos="0 0 0" size="0.01"/>
+
+      <!-- Marcas en la cáscara para ver el giro. -->
+      <geom name="mark_x" type="sphere" size="0.02" pos="0.13 0 0" mass="0" material="gold"/>
+      <geom name="mark_y" type="sphere" size="0.016" pos="0 0.13 0" mass="0" rgba="0.2 0.8 0.35 1"/>
+      <geom name="mark_z" type="sphere" size="0.016" pos="0 0 0.13" mass="0" rgba="0.95 0.95 0.95 1"/>
+
+      <!-- phi: rumbo del péndulo, relativo a la cáscara. -->
+      <body name="yaw" pos="0 0 0">
+        <joint name="phi_joint" type="hinge" axis="0 0 1"/>
+        <geom name="hub" type="cylinder" size="0.015 0.01" mass="0.05" rgba="0.45 0.45 0.5 1"/>
+
+        <!-- theta: inclinación desde el eje -Z de la cáscara. -->
+        <body name="pendulum">
+          <joint name="theta_joint" type="hinge" axis="0 1 0"/>
+          <geom name="arm" type="capsule" fromto="0 0 0 0 0 -0.07" size="0.008" mass="0.06"
+                rgba="0.8 0.8 0.85 1"/>
+          <geom name="bob" type="sphere" size="0.032" pos="0 0 -0.085" mass="1.6" material="bob"/>
+        </body>
+      </body>
+    </body>
+
+    <!-- Flecha cinemática: dirección de avance comandada. -->
+    <body name="heading" mocap="true" pos="0 0 0.4">
+      <geom name="heading_arrow" type="capsule" fromto="0 0 0 0.28 0 0" size="0.012"
+            rgba="0.15 0.9 0.45 1"/>
+      <geom name="heading_head" type="sphere" size="0.028" pos="0.28 0 0" rgba="0.15 0.9 0.45 1"/>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <motor name="phi" joint="phi_joint" gear="1" ctrlrange="-5 5" ctrllimited="true"/>
+    <motor name="theta" joint="theta_joint" gear="1" ctrlrange="-6 6" ctrllimited="true"/>
+  </actuator>
+
+  <sensor>
+    <framepos name="position" objtype="site" objname="imu"/>
+    <framequat name="orientation" objtype="site" objname="imu"/>
+    <framelinvel name="velocity" objtype="site" objname="imu"/>
+    <gyro name="gyro" site="imu"/>
+    <jointpos name="phi_pos" joint="phi_joint"/>
+    <jointpos name="theta_pos" joint="theta_joint"/>
+  </sensor>
+</mujoco>
