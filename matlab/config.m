@@ -20,11 +20,8 @@
 
 clear; clc;
 
-
 %% Punto de operación
-
 theta_op = 0;
-
 
 %% Parámetros físicos
 
@@ -50,11 +47,8 @@ D = zeros(4,1);
 
 G = ss(A, B, C, D);
 
-
 %% Control LQR
-
-
-Q = diag([0.99, 0.7, 0.99, 0.7]);
+Q = diag([0.3, 0.9, 0.2, 0.9]);
 R = 0.01;
 
 K = lqr(G, Q, R);
@@ -66,4 +60,5 @@ K = lqr(G, Q, R);
 Ac = A - B*K;
 Gcontrol = ss(Ac, zeros(4,1), C, D);
 
-% END ========
+% END ================
+% ====================

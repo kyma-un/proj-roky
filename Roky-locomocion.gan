@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Roky — locomoción" company="Kyma" webLink="" view-date="2026-08-31" view-index="0" gantt-divider-location="460" resource-divider-location="300" version="3.3.3316" locale="es">
+    <description><![CDATA[Diseño de locomoción de Roky.
+Ventana: 7 semanas, desde la semana del 1 de septiembre de 2026 (lunes 31 de agosto) hasta el viernes 16 de octubre.
+Las actividades ocupan las primeras 6 semanas. La semana del 12 de octubre queda libre.
+Calendario laboral de lunes a viernes.]]></description>
+    <view zooming-state="default:1" id="gantt-chart">
+        <field id="tpd3" name="Nombre" width="320" order="0"/>
+        <field id="tpd4" name="Inicio" width="120" order="1"/>
+        <field id="tpd5" name="Fin" width="120" order="2"/>
+        <field id="tpd6" name="Duración" width="90" order="3"/>
+        <field id="tpd9" name="Predecesoras" width="110" order="4"/>
+        <option id="taskLabelRight" value=""/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nombre" width="200" order="0"/>
+        <field id="1" name="Rol" width="150" order="1"/>
+    </view>
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="82e0211e238f4201854a737c3432b1e2" name="Diseño de locomoción" color="#8cb6ce" meeting="false" start="2026-08-31" duration="30" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes><![CDATA[Semanas 1 a 6, desde el lunes 31 de agosto de 2026. La semana 7 (12–16 de octubre) no tiene actividad.]]></notes>
+            <task id="1" uid="209a301b47c942e2b32656f810609e8d" name="Estado del arte" color="#6fa8dc" meeting="false" start="2026-08-31" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semana 1 (semana del 1 de septiembre): lunes 31 de agosto – viernes 4 de septiembre.]]></notes>
+                <depend id="2" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="2" uid="c4103b104b034ee28c5559749d95f68b" name="Definición de subsistemas e interfaces" color="#76a5af" meeting="false" start="2026-09-07" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semanas 2 y 3: lunes 7 de septiembre – viernes 18 de septiembre.]]></notes>
+                <depend id="3" type="2" difference="0" hardness="Strong"/>
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="3" uid="d6e17b87aa734d8583f130a1b27b3263" name="Testbench de pruebas" color="#e69138" meeting="false" start="2026-09-21" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semana 4, en paralelo con el modelo matemático: lunes 21 de septiembre – viernes 25 de septiembre.]]></notes>
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="4" uid="e81ed1c8b7814f78818009953f5dddab" name="Modelo matemático" color="#8e7cc3" meeting="false" start="2026-09-21" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semana 4, en paralelo con el testbench de pruebas: lunes 21 de septiembre – viernes 25 de septiembre.]]></notes>
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="5" uid="3918a909581c429a96d6282215504551" name="Propuesta de locomoción" color="#6aa84f" meeting="false" start="2026-09-28" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semanas 5 y 6: lunes 28 de septiembre – viernes 9 de octubre. Empieza cuando terminan el testbench y el modelo matemático.]]></notes>
+            </task>
+        </task>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

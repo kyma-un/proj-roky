@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Roky — pruebas y estructura" company="Kyma" webLink="" view-date="2026-10-12" view-index="0" gantt-divider-location="480" resource-divider-location="300" version="3.3.3316" locale="es">
+    <description><![CDATA[Continuación del diseño de locomoción de Roky.
+Empieza el lunes 12 de octubre de 2026, la semana siguiente a la propuesta de locomoción.
+Revisión de cálculos dinámicos (2 semanas) y, al terminar, en paralelo: pruebas TMC, pruebas AS5600 y diseño de estructura mecánica.
+El control de velocidad del stepper (1 semana) abre cuando terminan las pruebas de motor y encoder, en paralelo con la última semana de la estructura mecánica.
+Calendario laboral de lunes a viernes.]]></description>
+    <view zooming-state="default:1" id="gantt-chart">
+        <field id="tpd3" name="Nombre" width="340" order="0"/>
+        <field id="tpd4" name="Inicio" width="120" order="1"/>
+        <field id="tpd5" name="Fin" width="120" order="2"/>
+        <field id="tpd6" name="Duración" width="90" order="3"/>
+        <field id="tpd9" name="Predecesoras" width="110" order="4"/>
+        <option id="taskLabelRight" value=""/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nombre" width="200" order="0"/>
+        <field id="1" name="Rol" width="150" order="1"/>
+    </view>
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="90cba1f7815f4b5cb90a6d6cceb9b1c3" name="Pruebas y estructura" color="#8cb6ce" meeting="false" start="2026-10-12" duration="25" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes><![CDATA[Del lunes 12 de octubre al viernes 13 de noviembre de 2026.]]></notes>
+            <task id="1" uid="285a07feb9e74054b58e3071a40229d9" name="Revisión de cálculos dinámicos" color="#6fa8dc" meeting="false" start="2026-10-12" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semanas 1 y 2: lunes 12 de octubre – viernes 23 de octubre.]]></notes>
+                <depend id="2" type="2" difference="0" hardness="Strong"/>
+                <depend id="3" type="2" difference="0" hardness="Strong"/>
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="2" uid="53fdea8f6fed4a29b50f28b074a8a526" name="Prueba de motores paso a paso TMC" color="#e69138" meeting="false" start="2026-10-26" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semanas 3 y 4, en paralelo con el encoder y la estructura: lunes 26 de octubre – viernes 6 de noviembre.]]></notes>
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="3" uid="7bfda4e567c3443f8fc8b04290fdcfe9" name="Prueba de encoder AS5600" color="#8e7cc3" meeting="false" start="2026-10-26" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semanas 3 y 4, en paralelo con el TMC y la estructura: lunes 26 de octubre – viernes 6 de noviembre.]]></notes>
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="4" uid="3352be28e69a41a6a9bcd8b93660ad1a" name="Diseño de estructura mecánica" color="#76a5af" meeting="false" start="2026-10-26" duration="15" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semanas 3 a 5, en paralelo con las pruebas: lunes 26 de octubre – viernes 13 de noviembre. La última semana coincide con el control de velocidad.]]></notes>
+            </task>
+            <task id="5" uid="dccfd31bd57a4dae95dffbf5ced0220f" name="Control de velocidad stepper" color="#6aa84f" meeting="false" start="2026-11-09" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Semana 5, en paralelo con la última semana de la estructura mecánica. Abre al terminar las pruebas del TMC y del AS5600: lunes 9 de noviembre – viernes 13 de noviembre.]]></notes>
+            </task>
+        </task>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
